@@ -1,4 +1,4 @@
-# 2023000010058_Section_GitLab
+# 2023000010058_02_GitLab
 
 **Student Name:** Pronoti Rani Das  
 **Student ID:** 2023000010058  
@@ -16,4 +16,4 @@
    ```bash
    bash run_lab_pronoti.sh A https://github.com/<YOUR_USERNAME>/2023000010058_A_GitLab.git
    ```
-3. Update `[Insert Your Section]` and `<YOUR_USERNAME>` in `Pronoti_Rani_Das_2023000010058_GitLab_Report.docx`, remove the yellow callout box, and submit!
+3. Update `02` and `<YOUR_USERNAME>` in `Pronoti_Rani_Das_2023000010058_GitLab_Report.docx`, remove the yellow callout box, and submit!
